@@ -2,6 +2,7 @@
   "client_id": "https://eirfefrggrvgrgrtbg.github.io/recipe-book-oauth/client-metadata.json",
   "client_name": "Моя книга рецептов",
   "client_uri": "https://eirfefrggrvgrgrtbg.github.io/recipe-book-oauth/",
+  "logo_uri": "https://eirfefrggrvgrgrtbg.github.io/recipe-book-oauth/logo.png",
   "redirect_uris": [
     "http://127.0.0.1:49210/callback",
     "http://127.0.0.1/callback"
